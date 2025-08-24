@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.8)  24 AUG 2025 00:59
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.8)  24 AUG 2025 01:20
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -487,7 +487,7 @@ Package fontspec Info:
 (fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"Songti
 (fontspec)             SC/BI/OT:script=hani;language=dflt;"
 
-(./microeconomic.aux (./chapters/abstract.aux) (./chapters/chapter1.aux) (./chapters/chapter2.aux) (./chapters/appendixA.aux))
+(./microeconomic.aux (./chapters/abstract.aux) (./chapters/chapter1.aux) (./chapters/chapter2.aux) (./chapters/chapter12.aux) (./chapters/appendixA.aux))
 \openout1 = `microeconomic.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 56.
@@ -638,22 +638,34 @@ File: example-image.pdf Graphic file (type pdf)
 \openout2 = `chapters/chapter2.aux'.
 
  (./chapters/chapter2.tex)
+\openout2 = `chapters/chapter12.aux'.
+
+ (./chapters/chapter12.tex)
+
+[2
+
+
+
+
+
+
+]
 No file microeconomic.bbl.
 \openout2 = `chapters/appendixA.aux'.
 
-(./chapters/appendixA.tex) (./microeconomic.aux (./chapters/abstract.aux) (./chapters/chapter1.aux) (./chapters/chapter2.aux) (./chapters/appendixA.aux))
+(./chapters/appendixA.tex) (./microeconomic.aux (./chapters/abstract.aux) (./chapters/chapter1.aux) (./chapters/chapter2.aux) (./chapters/chapter12.aux) (./chapters/appendixA.aux))
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2022/07/14>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 10909 strings out of 473832
- 278568 string characters out of 5729482
- 666092 words of memory out of 5000000
- 33766 multiletter control sequences out of 15000+600000
+ 10934 strings out of 473832
+ 279381 string characters out of 5729482
+ 666451 words of memory out of 5000000
+ 33784 multiletter control sequences out of 15000+600000
  571968 words of font info for 102 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  93i,11n,114p,1202b,443s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on microeconomic.pdf (4 pages).
+Output written on microeconomic.pdf (5 pages).
